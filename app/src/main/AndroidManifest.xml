@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <uses-feature android:name="android.software.live_wallpaper" android:required="false" />
-
     <application
         android:allowBackup="true"
         android:label="@string/app_name">
@@ -30,17 +28,5 @@
                 android:name="android.appwidget.provider"
                 android:resource="@xml/p3_widget_info" />
         </receiver>
-
-        <service
-            android:name=".P3WallpaperService"
-            android:exported="true"
-            android:permission="android.permission.BIND_WALLPAPER">
-            <intent-filter>
-                <action android:name="android.service.wallpaper.WallpaperService" />
-            </intent-filter>
-            <meta-data
-                android:name="android.service.wallpaper"
-                android:resource="@xml/p3_wallpaper" />
-        </service>
     </application>
 </manifest>
